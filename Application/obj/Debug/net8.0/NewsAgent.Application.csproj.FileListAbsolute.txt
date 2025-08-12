@@ -1,0 +1,15 @@
+C:\Users\juliodl\source\repos\Prism\Application\bin\Debug\net8.0\NewsAgent.Application.deps.json
+C:\Users\juliodl\source\repos\Prism\Application\bin\Debug\net8.0\NewsAgent.Application.dll
+C:\Users\juliodl\source\repos\Prism\Application\bin\Debug\net8.0\NewsAgent.Application.pdb
+C:\Users\juliodl\source\repos\Prism\Application\bin\Debug\net8.0\NewsAgent.Domain.dll
+C:\Users\juliodl\source\repos\Prism\Application\bin\Debug\net8.0\NewsAgent.Domain.pdb
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.csproj.AssemblyReference.cache
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.AssemblyInfoInputs.cache
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.AssemblyInfo.cs
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.csproj.CoreCompileInputs.cache
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgen.09AC0CA2.Up2Date
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.dll
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\refint\NewsAgent.Application.dll
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.pdb
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\ref\NewsAgent.Application.dll
