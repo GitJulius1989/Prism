@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\juliodl\\source\\repos\\Prism\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Migrations\\20250812123625_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Migrations\\20250812123625_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|c:\\users\\juliodl\\source\\repos\\prism\\newsagent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|solutionrelative:newsagent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|c:\\users\\juliodl\\source\\repos\\prism\\infrastructure\\persistence\\efanalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\efanalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\usecases\\analyzeurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|solutionrelative:application\\usecases\\analyzeurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|c:\\users\\juliodl\\source\\repos\\prism\\newsagent.api\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|solutionrelative:newsagent.api\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\options.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|solutionrelative:application\\options.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\abstractions\\ianalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|solutionrelative:application\\abstractions\\ianalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\abstractions\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|solutionrelative:application\\abstractions\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|c:\\users\\juliodl\\source\\repos\\prism\\infrastructure\\providers\\newssearch\\newscatcherprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,10 +59,6 @@
       "RelativeMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|solutionrelative:newsagent.api\\endpoints\\analyzeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\options.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\NewsAgent.Application.csproj|solutionrelative:application\\options.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{67450EA5-16E6-4D51-82AE-83FE3467F017}|Domain\\NewsAgent.Domain.csproj|c:\\users\\juliodl\\source\\repos\\prism\\domain\\entities\\domainreputation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67450EA5-16E6-4D51-82AE-83FE3467F017}|Domain\\NewsAgent.Domain.csproj|solutionrelative:domain\\entities\\domainreputation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -55,28 +79,8 @@
       "RelativeMoniker": "D:0:0:{67450EA5-16E6-4D51-82AE-83FE3467F017}|Domain\\NewsAgent.Domain.csproj|solutionrelative:domain\\newsagent.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|c:\\users\\juliodl\\source\\repos\\prism\\newsagent.api\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{98F4A699-A4E0-4C76-91A1-1FF2299004C2}|NewsAgent.Api\\NewsAgent.Api.csproj|solutionrelative:newsagent.api\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\Infrastructure.csproj|c:\\users\\juliodl\\source\\repos\\prism\\infrastructure\\persistence\\newsagentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\newsagentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\usecases\\analyzeurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|solutionrelative:application\\usecases\\analyzeurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|c:\\users\\juliodl\\source\\repos\\prism\\infrastructure\\persistence\\efanalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\efanalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\abstractions\\ianalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|solutionrelative:application\\abstractions\\ianalysisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|c:\\users\\juliodl\\source\\repos\\prism\\application\\abstractions\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5A4F396-9B89-4442-943D-9FCA8D925298}|Application\\Application.csproj|solutionrelative:application\\abstractions\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|c:\\users\\juliodl\\source\\repos\\prism\\infrastructure\\persistence\\newsagentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C37DD36-8771-4B20-A669-9ADDB4153D8C}|Infrastructure\\NewsAgent.Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\newsagentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,76 +90,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 249,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "NewsAgent.Infrastructure",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\NewsAgent.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "Infrastructure\\NewsAgent.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\NewsAgent.Infrastructure.csproj",
-              "RelativeToolTip": "Infrastructure\\NewsAgent.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-12T12:12:01.681Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NewsAgent.Api",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\NewsAgent.Api.csproj",
-              "RelativeDocumentMoniker": "NewsAgent.Api\\NewsAgent.Api.csproj",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\NewsAgent.Api.csproj",
-              "RelativeToolTip": "NewsAgent.Api\\NewsAgent.Api.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-12T12:05:54.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "StubClaimExtractor.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\StubClaimExtractor.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\StubClaimExtractor.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\StubClaimExtractor.cs",
-              "RelativeToolTip": "Infrastructure\\StubClaimExtractor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T12:04:47.903Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "HtmlArticleFetcher.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
-              "RelativeToolTip": "Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAApwAsAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T11:43:29.694Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "20250812123625_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Migrations\\20250812123625_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250812123625_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Migrations\\20250812123625_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250812123625_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:36:25.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\Program.cs",
               "RelativeDocumentMoniker": "NewsAgent.Api\\Program.cs",
               "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\Program.cs",
               "RelativeToolTip": "NewsAgent.Api\\Program.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAcwDMAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T11:07:08.442Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "NewscatcherProvider.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Providers\\NewsSearch\\NewscatcherProvider.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Providers\\NewsSearch\\NewscatcherProvider.cs",
@@ -168,7 +137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "AnalyzeEndpoints.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\Endpoints\\AnalyzeEndpoints.cs",
               "RelativeDocumentMoniker": "NewsAgent.Api\\Endpoints\\AnalyzeEndpoints.cs",
@@ -181,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "Options.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Options.cs",
               "RelativeDocumentMoniker": "Application\\Options.cs",
@@ -194,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "DomainReputation.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\DomainReputation.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\DomainReputation.cs",
@@ -207,98 +176,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AnalysisItem.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\AnalysisItem.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\AnalysisItem.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\AnalysisItem.cs",
-              "RelativeToolTip": "Domain\\Entities\\AnalysisItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T11:41:12.893Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Analysis.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\Analysis.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Analysis.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\Analysis.cs",
-              "RelativeToolTip": "Domain\\Entities\\Analysis.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T11:41:06.434Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "NewsAgent.Domain",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
-              "RelativeDocumentMoniker": "Domain\\NewsAgent.Domain.csproj",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
-              "RelativeToolTip": "Domain\\NewsAgent.Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-12T11:36:43.197Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": ".env",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\.env",
-              "RelativeDocumentMoniker": "NewsAgent.Api\\.env",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\.env",
-              "RelativeToolTip": "NewsAgent.Api\\.env",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-12T11:31:35.903Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "EfAnalysisRepository.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Persistence\\EfAnalysisRepository.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\EfAnalysisRepository.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Persistence\\EfAnalysisRepository.cs",
-              "RelativeToolTip": "Infrastructure\\Persistence\\EfAnalysisRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T11:15:42.403Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "IAnalysisRepository.cs",
-              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Abstractions\\IAnalysisRepository.cs",
-              "RelativeDocumentMoniker": "Application\\Abstractions\\IAnalysisRepository.cs",
-              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Abstractions\\IAnalysisRepository.cs",
-              "RelativeToolTip": "Application\\Abstractions\\IAnalysisRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T11:14:12.14Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
               "Title": "AnalyzeUrl.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\UseCases\\AnalyzeUrl.cs",
               "RelativeDocumentMoniker": "Application\\UseCases\\AnalyzeUrl.cs",
               "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\UseCases\\AnalyzeUrl.cs",
               "RelativeToolTip": "Application\\UseCases\\AnalyzeUrl.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T10:49:27.45Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 2,
+              "Title": "EfAnalysisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Persistence\\EfAnalysisRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\EfAnalysisRepository.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Persistence\\EfAnalysisRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\EfAnalysisRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:15:42.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HtmlArticleFetcher.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
+              "RelativeToolTip": "Infrastructure\\Providers\\Fetchers\\HtmlArticleFetcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAApwAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:43:29.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StubClaimExtractor.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\StubClaimExtractor.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\StubClaimExtractor.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\StubClaimExtractor.cs",
+              "RelativeToolTip": "Infrastructure\\StubClaimExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:04:47.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Abstractions.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Abstractions\\Abstractions.cs",
               "RelativeDocumentMoniker": "Application\\Abstractions\\Abstractions.cs",
@@ -311,7 +241,98 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 6,
+              "Title": "IAnalysisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Abstractions\\IAnalysisRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Abstractions\\IAnalysisRepository.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Application\\Abstractions\\IAnalysisRepository.cs",
+              "RelativeToolTip": "Application\\Abstractions\\IAnalysisRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:14:12.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\.env",
+              "RelativeDocumentMoniker": "NewsAgent.Api\\.env",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\.env",
+              "RelativeToolTip": "NewsAgent.Api\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-12T11:31:35.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NewsAgent.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\NewsAgent.Api.csproj",
+              "RelativeDocumentMoniker": "NewsAgent.Api\\NewsAgent.Api.csproj",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\NewsAgent.Api\\NewsAgent.Api.csproj",
+              "RelativeToolTip": "NewsAgent.Api\\NewsAgent.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T12:05:54.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NewsAgent.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\NewsAgent.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\NewsAgent.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\NewsAgent.Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\NewsAgent.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T12:12:01.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnalysisItem.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\AnalysisItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\AnalysisItem.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\AnalysisItem.cs",
+              "RelativeToolTip": "Domain\\Entities\\AnalysisItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:41:12.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Analysis.cs",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\Analysis.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Analysis.cs",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Entities\\Analysis.cs",
+              "RelativeToolTip": "Domain\\Entities\\Analysis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:41:06.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NewsAgent.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\NewsAgent.Domain.csproj",
+              "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
+              "RelativeToolTip": "Domain\\NewsAgent.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T11:36:43.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "NewsAgentDbContext.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Infrastructure\\Persistence\\NewsAgentDbContext.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Persistence\\NewsAgentDbContext.cs",
@@ -323,18 +344,14 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "Classification.cs",
               "DocumentMoniker": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Enum\\Classification.cs",
               "RelativeDocumentMoniker": "Domain\\Enum\\Classification.cs",
               "ToolTip": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\Enum\\Classification.cs",
               "RelativeToolTip": "Domain\\Enum\\Classification.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAowBoAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T09:28:36.346Z",
               "EditorCaption": ""

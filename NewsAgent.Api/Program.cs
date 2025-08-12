@@ -1,4 +1,3 @@
-using Application.Abstractions;
 using DotNetEnv;
 using Infrastructure.Persistence;
 using Microsoft.AspNetCore.RateLimiting;

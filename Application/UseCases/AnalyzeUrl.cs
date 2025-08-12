@@ -1,5 +1,4 @@
-﻿using Application.Abstractions;
-using NewsAgent.Application.Abstractions;
+﻿using NewsAgent.Application.Abstractions;
 using NewsAgent.Domain.Enum;
 
 namespace NewsAgent.Application.UseCases

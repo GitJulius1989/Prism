@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using NewsAgent.Domain.Enum;
 
 
-namespace Application.Abstractions
+namespace NewsAgent.Application.Abstractions
 {
     public interface IAnalysisRepository
     {

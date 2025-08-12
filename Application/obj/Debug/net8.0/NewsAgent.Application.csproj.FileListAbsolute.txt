@@ -13,3 +13,4 @@ C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Appli
 C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\refint\NewsAgent.Application.dll
 C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.pdb
 C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\ref\NewsAgent.Application.dll
+C:\Users\juliodl\source\repos\Prism\Application\obj\Debug\net8.0\NewsAgent.Application.sourcelink.json

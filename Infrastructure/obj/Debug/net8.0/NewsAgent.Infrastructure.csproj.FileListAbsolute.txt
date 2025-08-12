@@ -17,3 +17,4 @@ C:\Users\juliodl\source\repos\Prism\Infrastructure\obj\Debug\net8.0\NewsAgent.In
 C:\Users\juliodl\source\repos\Prism\Infrastructure\obj\Debug\net8.0\ref\NewsAgent.Infrastructure.dll
 C:\Users\juliodl\source\repos\Prism\Infrastructure\bin\Debug\net8.0\NewsAgent.Infrastructure.runtimeconfig.json
 C:\Users\juliodl\source\repos\Prism\Infrastructure\obj\Debug\net8.0\NewsAgent.Infrastructure.genruntimeconfig.cache
+C:\Users\juliodl\source\repos\Prism\Infrastructure\obj\Debug\net8.0\NewsAgent.Infrastructure.sourcelink.json
