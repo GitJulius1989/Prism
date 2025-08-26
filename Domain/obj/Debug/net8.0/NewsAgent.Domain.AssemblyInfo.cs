@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NewsAgent.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4a51c0412de6160a10fe096826283927fa8f17c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+851de4309ea66d71b9b7262a6bdbefb2d6546fda")]
 [assembly: System.Reflection.AssemblyProductAttribute("NewsAgent.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NewsAgent.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

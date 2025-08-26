@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\juliodl\\Desktop\\Proyects\\Prism\\Domain\\NewsAgent.Domain.csproj",
       "projectName": "NewsAgent.Domain",
-      "projectPath": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\NewsAgent.Domain.csproj",
+      "projectPath": "C:\\Users\\juliodl\\Desktop\\Proyects\\Prism\\Domain\\NewsAgent.Domain.csproj",
       "packagesPath": "C:\\Users\\juliodl\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\juliodl\\source\\repos\\Prism\\Domain\\obj\\",
+      "outputPath": "C:\\Users\\juliodl\\Desktop\\Proyects\\Prism\\Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -73,7 +73,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
